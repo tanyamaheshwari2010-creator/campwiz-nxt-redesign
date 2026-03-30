@@ -1,16 +1,44 @@
-# React + Vite
+# # CampWiz NxT UI Redesign
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A minimal and efficient media evaluation interface inspired by CampWiz NxT, designed to streamline the jury process for reviewing media files such as images, audio, and video.
 
-Currently, two official plugins are available:
+## Overview
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+CampWiz NxT is used to evaluate media submissions during Wiki Loves contests on Wikimedia Commons. This project focuses on redesigning the frontend using React, with an emphasis on clarity, usability, and minimal interaction.
 
-## React Compiler
+The goal is to create a clean and intuitive interface that allows jurors to focus on reviewing submissions without unnecessary distractions.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+##  Features
 
-## Expanding the ESLint configuration
+-  Display of media (Images, Audio, Video)
+-  Rating system (1–5 stars)
+-  Approve /  Reject workflow
+-  Component-based architecture using React
+-  Responsive layout using Tailwind CSS
+-  Optimized rendering with React.memo
+-  Pagination for handling multiple media items
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Tech Stack
+
+- React.js
+- Tailwind CSS
+- JavaScript (ES6+)
+
+## Design Philosophy
+
+- Minimal and distraction-free interface
+- Focus on usability and readability
+- Reduced cognitive load for jurors
+- Purpose-driven interactions only
+
+## Future Improvements
+
+- Integration with backend APIs (Wikimedia Commons)
+- Authentication for jurors
+- Filtering and sorting of media
+- Keyboard shortcuts for faster evaluation
+- Advanced scoring system
+
+##  Purpose
+
+This project was built as a practice implementation aligned with the GSoC CampWiz NxT Redesign idea, focusing on improving frontend usability using React and SPA.
